@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dj7i4jrccc1xu"
+path="res://.godot/imported/bark.mp3-ab5be08fb9b2e8b4cc8b84a3eaca45af.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/bark.mp3"
+dest_files=["res://.godot/imported/bark.mp3-ab5be08fb9b2e8b4cc8b84a3eaca45af.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

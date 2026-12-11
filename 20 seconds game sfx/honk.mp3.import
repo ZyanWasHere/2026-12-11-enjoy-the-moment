@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://crask1i816ixh"
+path="res://.godot/imported/honk.mp3-9d9d75d95217c569d0618327d7489682.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/honk.mp3"
+dest_files=["res://.godot/imported/honk.mp3-9d9d75d95217c569d0618327d7489682.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

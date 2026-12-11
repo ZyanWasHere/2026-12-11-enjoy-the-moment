@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b48f2trausvj5"
+path="res://.godot/imported/fart.mp3-a7e1796baad57d2aae506f30d136d129.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/fart.mp3"
+dest_files=["res://.godot/imported/fart.mp3-a7e1796baad57d2aae506f30d136d129.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://bd03lbcptiwil"]
+
+[ext_resource type="Script" uid="uid://274vb5slstn4" path="res://start.gd" id="1_obnf1"]
+[ext_resource type="PackedScene" uid="uid://vxyagv4w6yx3" path="res://start level.blend" id="1_usdp3"]
+
+[sub_resource type="Environment" id="Environment_usdp3"]
+background_mode = 1
+background_color = Color(0.0750323, 0.2818209, 0.6792101, 1)
+background_energy_multiplier = 2.0
+ambient_light_source = 1
+reflected_light_source = 2
+
+[node name="Node3D" type="Node3D" unique_id=1728677725]
+script = ExtResource("1_obnf1")
+
+[node name="start level" parent="." unique_id=343101638 instance=ExtResource("1_usdp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13263214, -9.711526, 0.17708325)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=564820460]
+transform = Transform3D(0.33835185, 0, -0.94101965, 0, 1, 0, 0.94101965, 0, 0.33835185, -10.019733, -0.5989313, 3.7055156)
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=1384820614]
+transform = Transform3D(0.91227704, -0.054961506, -0.40586933, 0.4095738, 0.12242023, 0.90402573, 0, -0.99095535, 0.13419195, 0, 0, 0)
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_normal_bias = 1.307
+shadow_opacity = 0.75
+shadow_blur = 0.0
+directional_shadow_split_1 = 0.13
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=797233029]
+transform = Transform3D(0.25480866, -0.78908, 0.55895025, 0.37423784, 0.6134575, 0.69542503, -0.89163816, 0.031979986, 0.45161787, 0, 0, 0)
+shadow_enabled = true
+shadow_bias = 0.02
+shadow_normal_bias = 1.307
+shadow_opacity = 0.75
+shadow_blur = 0.0
+directional_shadow_split_1 = 0.13
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=469720693]
+environment = SubResource("Environment_usdp3")
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=1555774018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1390333, -0.25425673, 2.6353846)
+billboard = 1
+text = "how would you spend
+your last day on earth?"
+font_size = 48
+
+[node name="Label3D" type="Label3D" parent="." unique_id=293735631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.0850663, -0.7239361, 2.5769951)
+billboard = 1
+text = "press enter or space to start"

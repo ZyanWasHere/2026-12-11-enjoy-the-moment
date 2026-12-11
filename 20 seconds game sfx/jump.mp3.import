@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c2vgnigymdfaa"
+path="res://.godot/imported/jump.mp3-ed3b820501f5c6bbe141e6c3eeab799f.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/jump.mp3"
+dest_files=["res://.godot/imported/jump.mp3-ed3b820501f5c6bbe141e6c3eeab799f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

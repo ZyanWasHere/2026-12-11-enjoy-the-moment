@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b0bunc0u12js"
+path="res://.godot/imported/swallow.mp3-ca16d875611009748871d96516e66c8e.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/swallow.mp3"
+dest_files=["res://.godot/imported/swallow.mp3-ca16d875611009748871d96516e66c8e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

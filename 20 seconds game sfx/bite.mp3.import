@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dmpkbnpl8rgw8"
+path="res://.godot/imported/bite.mp3-1e985891832a0f3c003d3dc87b8f3a4b.mp3str"
+
+[deps]
+
+source_file="res://20 seconds game sfx/bite.mp3"
+dest_files=["res://.godot/imported/bite.mp3-1e985891832a0f3c003d3dc87b8f3a4b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
